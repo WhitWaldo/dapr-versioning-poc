@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkflowSpaghetti", "WorkflowSpaghetti\WorkflowSpaghetti.csproj", "{38733F63-655A-4ECF-9743-D2B633B83C90}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38733F63-655A-4ECF-9743-D2B633B83C90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38733F63-655A-4ECF-9743-D2B633B83C90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38733F63-655A-4ECF-9743-D2B633B83C90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38733F63-655A-4ECF-9743-D2B633B83C90}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
